@@ -1,6 +1,57 @@
 {
   "stories": [
     {
+      "slug": "winter-pool-cover-care",
+      "title": "Winter cover care: protecting your above ground pool from snow and ice",
+      "date": "2026-11-16",
+      "category": "Seasonal",
+      "readMinutes": 4,
+      "summary": "Snow, ice, and standing water can stretch a cover and push on your pool walls. Here's how to check your cover, clear snow safely, and keep water off it until spring.",
+      "body": [
+        "Your pool is closed and the cover is on. It's tempting to forget about it until spring, but the next few months are when a Michigan winter tests that cover the hardest. A few minutes of attention after each storm can save you a torn cover, a stretched liner, or a bent wall.",
+        "## Why the weight on your cover matters",
+        "On an above ground pool, the cover is held by a cable and winch that wraps around the top of the wall. When snow, ice, or water piles up on top, that cover pulls inward on the walls. Enough weight can warp a sidewall or tear the cover.",
+        "The numbers add up quickly. Snow weighs roughly 10 to 20 pounds per cubic foot, and ice weighs more than twice that. On an 80 square foot area, 3 inches of snow can top 200 pounds, and a foot of snow can pass 800 pounds. Wet, heavy snow can weigh several times more than fluffy snow of the same depth, so you can't judge the load just by looking at it.",
+        "## Keep the cover resting on the water",
+        "A cover is meant to sit on the water, ice, or an air pillow, not hang in the air. When it hangs, the walls carry all the load. That's one reason the water level matters through the winter. A low water level stresses both the cover and the pool, so check it from time to time and keep an eye out for signs of a leak.",
+        "## Check your air pillow",
+        "An air pillow sits under the center of the cover and gives freezing water somewhere to expand, so ice doesn't press as hard on your walls and liner. It also nudges debris and water toward the edges, where they're easier to clear.",
+        "A pillow does its job best when it's filled about 60 to 80 percent, soft enough to give as the ice forms, and kept near the middle of the pool. If you notice it has drifted, you can guide it back gently with a pole, being careful not to puncture it.",
+        "## Clearing snow the safe way",
+        "After a big snowfall, it's worth clearing the cover. A few tips:",
+        "- Use a soft push broom to slide snow off and over the side. If you can't reach the middle, sweep the snow away from you so it melts toward the edges.",
+        "- A leaf blower works well on light, fresh snow, but not on wet, packed snow.",
+        "- Never use a shovel, rake, or anything metal, sharp, or pointed. One slip can tear the cover or the liner underneath.",
+        "- Skip rock salt and sidewalk ice melt on the cover.",
+        "- Stay on the ground. Don't climb onto the pool or lean your weight on the top rail to reach farther.",
+        "## Pump off standing water",
+        "When snow melts or rain falls on a solid cover, the water sits on top and adds weight. A cover pump is the easiest way to keep up with it, and even an inch or so of standing water can be more weight than you want sitting there. Mesh covers let water drain through, but then the pool's water level can creep up and may need lowering later in the season.",
+        "Standing water on a cover is also a safety issue. A floating winter cover is not a safety cover, and young children can drown in less than 2 inches of water. Pump water off regularly, keep gates locked, and keep toys and climbable furniture away from the pool area all winter.",
+        "## Wind and leaves",
+        "Strong winter winds can get under a loose cover. Make sure the winch is snug, and consider cover clips, wall bags, or a cover seal for extra hold. If you put a leaf net on at closing, pull it off once the leaves are done falling so it doesn't trap a heavy, wet mat on the cover.",
+        "## Looking ahead to spring",
+        "A cover that comes through winter in one piece makes spring opening a lot easier. If you find a tear or a stretched liner when the snow melts, Brightside Pools handles liner replacements and spring openings across Macomb County and nearby areas, and you can book ahead at brightsidepools.netlify.app."
+      ],
+      "sources": [
+        {
+          "title": "How To Remove Snow From a Pool Cover (Pool Research)",
+          "url": "https://poolresearch.com/remove-snow-cover/"
+        },
+        {
+          "title": "How to Use a Pool Pillow For Winter Pool Protection (Pool Research)",
+          "url": "https://poolresearch.com/air-pillow/"
+        },
+        {
+          "title": "Above Ground Covers Tips and Tricks (Royal Swimming Pools)",
+          "url": "https://knowledgebase.royalswimmingpools.com/en/above-ground-covers-tips-and-tricks"
+        },
+        {
+          "title": "Pool Dangers: Drowning Prevention When It's Not Swimming Time (HealthyChildren.org, American Academy of Pediatrics)",
+          "url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Pool-Dangers-Drowning-Prevention-When-Not-Swimming-Time.aspx"
+        }
+      ]
+    },
+    {
       "slug": "winter-water-chemistry",
       "title": "Getting your pool water ready for a Michigan winter",
       "date": "2026-11-09",
