@@ -1,6 +1,61 @@
 {
   "stories": [
     {
+      "slug": "storing-pool-chemicals-winter",
+      "title": "Storing pool chemicals safely over a Michigan winter",
+      "date": "2026-11-23",
+      "category": "Safety",
+      "readMinutes": 4,
+      "summary": "Leftover pool chemicals need a cool, dry, locked spot this winter. Here's how to store them safely, keep liquids from freezing, and tell what will still be good in spring.",
+      "body": [
+        "The pool is closed, but there's a good chance a few half-used buckets and jugs of pool chemicals are still sitting in your garage or shed. How you store them over the next few months matters, both for your family's safety and for whether those products will still work when spring comes around.",
+        "## Pick a spot that's cool, dry and locked",
+        "Pool chemicals do best in a cool, dry, well-ventilated place out of direct sunlight. The CDC recommends keeping them below 95°F and away from heat sources, open flames and anything that could get them wet. Even a little moisture or humidity can cause some products to give off dangerous fumes.",
+        "A garage is a common choice, but it's only a good one if the chemicals go into a closed bin or cabinet that locks and still has some ventilation. Keep that storage away from gasoline, gas-powered equipment like mowers and snowblowers, grills and other flammables. Don't smoke near it.",
+        "Lock it up. Pool chemicals are a real hazard to curious kids and pets, and a lock is the simplest way to keep them out.",
+        "## Keep everything separate",
+        "Some pool chemicals can react dangerously with each other, so where you put them matters. A few rules for storage:",
+        "- Store acids, like pH decreaser or muriatic acid, away from chlorine products.",
+        "- Don't store different types of chlorine together, and never let dry and liquid chlorine mix.",
+        "- Store liquids low and never stack a liquid above a powder, so a leak can't drip onto something else.",
+        "- Keep chemicals in their original, labeled containers with the lids tight. Never pour them into another container, and never reuse an empty one.",
+        "## Don't let liquids freeze",
+        "Cold is less of a worry than heat for most dry products, but a Michigan winter is hard on liquids. Liquid chemicals that freeze can separate and lose strength, and frozen liquid chlorine is not usable even after it thaws. If your garage or shed drops below freezing, move liquids somewhere that stays above freezing, or plan to use them up rather than store them. Leaving chemicals outside for the winter is not a good idea for any pool product.",
+        "## How long will they last?",
+        "Pool chemicals don't keep forever, and sanitizers lose strength the fastest. One manufacturer's general estimates, assuming good storage:",
+        "- Liquid chlorine: about 3 to 6 months",
+        "- Granular shock: about a year",
+        "- Bromine: best used the season you buy it",
+        "- Balancing chemicals like pH and alkalinity adjusters: up to two seasons",
+        "These are rough guides, so check each product's label. Before using last year's products in spring, look for clumping, discoloration, separation or a strong odor. Those are signs a product has broken down. When in doubt, test your water after adding a product so you know it actually did its job.",
+        "Going forward, buying about a season's worth at a time usually beats buying in bulk, since even well-stored chemicals slowly lose potency.",
+        "## Getting rid of old or unknown chemicals",
+        "Follow the label's disposal directions. If a container has lost its label, or a product has clearly gone bad, don't toss it in the trash or pour it out. Contact the manufacturer or your local hazardous waste program for the right way to get rid of it.",
+        "## When you do handle them",
+        "Whenever you move or open pool chemicals, wear gloves and eye protection. When you use them in the pool, follow the product label for how much to add, add them to the water one at a time, and never mix chemicals together outside the pool.",
+        "## Looking ahead to spring",
+        "A quick check of your chemical shelf in early spring tells you what you can still use and what needs replacing before opening day. If you'd like help getting your pool up and running, Brightside Pools handles spring openings starting at $300, and you can book ahead at brightsidepools.netlify.app."
+      ],
+      "sources": [
+        {
+          "title": "Pool Chemical Safety (CDC Healthy Swimming)",
+          "url": "https://www.cdc.gov/healthy-swimming/toolkit/pool-chemical-safety.html"
+        },
+        {
+          "title": "Before You Store Pool Chemicals poster (CDC)",
+          "url": "https://www.cdc.gov/healthy-swimming/media/pdfs/Pool-Chemical-Safety-STORAGE-poster-p.pdf"
+        },
+        {
+          "title": "How to Properly Store Your Pool Chemicals (Pool Research)",
+          "url": "https://poolresearch.com/chemical-storage/"
+        },
+        {
+          "title": "Can You Open Your Pool with Last Year's Pool Chemicals? (HTH)",
+          "url": "https://hthpools.com/blogs/pools/can-you-open-your-pool-with-last-years-pool-chemicals"
+        }
+      ]
+    },
+    {
       "slug": "winter-pool-cover-care",
       "title": "Winter cover care: protecting your above ground pool from snow and ice",
       "date": "2026-11-16",
