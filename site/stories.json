@@ -1,6 +1,61 @@
 {
   "stories": [
     {
+      "slug": "winter-pump-filter-storage",
+      "title": "Keeping your pool pump and filter safe through a Michigan winter",
+      "date": "2026-11-30",
+      "category": "Equipment",
+      "readMinutes": 4,
+      "summary": "A little water left in a pump or filter can crack it in a hard freeze. Here's how to make sure your equipment is drained, dry and stored safely until spring.",
+      "body": [
+        "Your pool is covered and quiet for the season, but the pump, filter and hoses that keep it running all summer are still worth a few minutes of attention. In a Michigan winter, the biggest threat to that equipment isn't snow on the lid. It's a small amount of water left inside it.",
+        "## Why leftover water is the enemy",
+        "Water expands as it freezes, and that expansion can split a pump housing, crack a filter tank or burst a hose. Equipment guides from pool suppliers agree on the fix: get every bit of water out, let the parts dry, and keep them somewhere they won't freeze. If your equipment was put away in a hurry this fall, now is a good time to double-check it before the deep cold of December and January settles in.",
+        "## The pump",
+        "- Make sure the pump is unplugged or switched off at the breaker so it can't start by accident.",
+        "- Remove the drain plugs so no water is trapped in the pump body or strainer housing.",
+        "- Empty and clean the strainer basket, then let it dry.",
+        "- Drop the drain plugs into the pump basket for the winter. That way they're right where you need them in spring instead of lost in a drawer.",
+        "## Sand filters",
+        "If you have a sand filter with a multiport valve, the valve should be set to its \"Winterize\" position so water can drain out of it. The drain cap at the bottom of the tank should be removed and stored, not screwed back in. If your valve has a small air bleeder or sight glass, those can go in the pump basket too. You don't need to take the sand out for winter; one supplier notes filter sand typically lasts around four to five years before it needs replacing.",
+        "## Cartridge filters",
+        "Cartridge filters are simpler. Open the air relief valve, take the cartridge out, rinse it with a garden hose, and let both the cartridge and the empty tank dry completely before storing them. Putting them away damp can lead to mold and a musty smell when you open the pool next year.",
+        "## Hoses, chlorinators and salt systems",
+        "- Disconnect the filter hoses, drain them, and store them laid out straight rather than tightly kinked.",
+        "- If you use an automatic chlorine feeder, drain it and remove its plugs as well.",
+        "- On a saltwater system, use the generator's winter setting if it has one, or remove the cell, clean it according to the manufacturer's instructions, and store it indoors.",
+        "## Where to keep it all",
+        "The safest spot is indoors somewhere that stays above freezing, like a basement or a heated garage, and dry. If a sand filter is too heavy to move, suppliers say it can stay outside as long as every drain plug is out and the tank is empty, ideally under an equipment cover or a heavy tarp.",
+        "While you're in there, give the equipment a quick look. Cracks in the pump housing or filter tank, brittle hoses and worn clamps are better found now than on the first warm weekend you want to swim.",
+        "## A quick safety note",
+        "If you're storing equipment near leftover pool chemicals, keep them apart. Chemicals belong in their own cool, dry, locked spot, in their original containers, and should never be mixed. Wear gloves and eye protection if you need to handle them.",
+        "## Looking ahead to spring",
+        "When the weather turns, the plugs go back in, the hoses go back on, and the system gets primed before the pool comes back to life. If you'd rather have someone else handle that, Brightside Pools does spring openings starting at $300, and you can reserve a spot with a $250 deposit at brightsidepools.netlify.app."
+      ],
+      "sources": [
+        {
+          "title": "Winterizing Your Above Ground Pool Equipment (Premier Pools & Spas)",
+          "url": "https://premierpools.com/blogs/info/winterizing-your-above-ground-pool-equipment"
+        },
+        {
+          "title": "Sand Filter System: How to Winterize for Pool Closing (The Pool Factory)",
+          "url": "https://www.thepoolfactory.com/blogs/pool-care/sand-filter-system-how-to-winterize-for-pool-closing"
+        },
+        {
+          "title": "How to Winterize Your Cartridge Filter System (The Pool Factory)",
+          "url": "https://www.thepoolfactory.com/blogs/pool-care/how-to-winterize-your-cartridge-filter-system"
+        },
+        {
+          "title": "How to Winterize Your Pool Pump and Filter (Pool Research)",
+          "url": "https://poolresearch.com/winterize-pump-filter/"
+        },
+        {
+          "title": "Winterizing an Above Ground Pool (Leslie's)",
+          "url": "https://www.lesliespool.com/blog/winterizing-an-above-ground-pool-for-freezing-conditions/"
+        }
+      ]
+    },
+    {
       "slug": "storing-pool-chemicals-winter",
       "title": "Storing pool chemicals safely over a Michigan winter",
       "date": "2026-11-23",
@@ -136,8 +191,14 @@
         "Get the chemistry right now, and opening day next spring is usually a matter of taking the cover off, not fighting green water."
       ],
       "sources": [
-        { "title": "How to Close a Pool for Winter (SwimmingPool.com)", "url": "https://www.swimmingpool.com/maintenance/close-a-pool" },
-        { "title": "Off-season essentials: Physical and chemical winterization (Pool & Spa Marketing)", "url": "https://www.poolspamarketing.com/trade/features/off-season-essentials-physical-and-chemical-winterization/3/" }
+        {
+          "title": "How to Close a Pool for Winter (SwimmingPool.com)",
+          "url": "https://www.swimmingpool.com/maintenance/close-a-pool"
+        },
+        {
+          "title": "Off-season essentials: Physical and chemical winterization (Pool & Spa Marketing)",
+          "url": "https://www.poolspamarketing.com/trade/features/off-season-essentials-physical-and-chemical-winterization/3/"
+        }
       ]
     }
   ]
