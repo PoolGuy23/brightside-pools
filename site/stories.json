@@ -1,6 +1,57 @@
 {
   "stories": [
     {
+      "slug": "pool-losing-water-under-winter-cover",
+      "title": "Is your pool losing water under its winter cover?",
+      "date": "2026-12-07",
+      "category": "Pool care",
+      "readMinutes": 4,
+      "summary": "A sinking winter cover can mean a hole in the cover or a leak in the liner. Here's how to tell the difference, and what to do until spring.",
+      "body": [
+        "You glance out the kitchen window and the winter cover looks lower than it did last week. Is the pool leaking, or is it just the weight of the snow? It's worth finding out, because the water in your pool does an important job all winter: it helps hold up the cover and keeps the liner in place.",
+        "## Why the water level matters",
+        "When the water drops, the cover loses its support. Rain, snow and leaves then pull on it, and that strain can pass to the pool frame. Pool service companies warn that, in a bad case, the pool can collapse. Low water is hard on the liner too. It can shift, pucker or pull away from the wall, and surface ice that slips as the water falls can tear it.",
+        "## Make it a twice-a-month habit",
+        "Pool supply educators suggest checking the water level at least once or twice a month through the off-season. If you can safely see the water at the edge, note how far it sits below the skimmer and write it down with the date. Two or three notes will tell you far more than a guess.",
+        "Stay on the ground or your deck while you look. Never climb, lean or stand on the cover or the ice, and keep kids and pets away from the pool.",
+        "## Check the cover first",
+        "A dropping level doesn't always mean a bad liner. If your solid cover has a hole and you use a cover pump, the pump can pull pool water up through the hole and send it across the yard. Here's what to look for:",
+        "- Holes or tears, especially near where the pump sits. Patch them as soon as you can with a winter cover patch, since tears tend to grow.",
+        "- A pump that keeps finding water even when there's been no rain or melting snow. Turn it off and see if the level holds.",
+        "- Loose edges or slack in the cover.",
+        "If the cover is frozen in place, leave it alone. Shifting it or breaking up the ice can cause more damage.",
+        "## Signs it may be the liner",
+        "- The cover keeps sinking even with the pump off.",
+        "- The ground outside the pool is damp or soggy in one spot. That wet area may line up with the hole.",
+        "- The level falls, then stops. The place where it settles is a good spot to start looking once the weather warms up.",
+        "## What to do until spring",
+        "If the loss is slow and the pool isn't iced over, adding water with a garden hose is often a better choice than trying a winter repair. Only bring it back to the level it was closed at, below the skimmer and return. Disconnect and drain the hose when you're done.",
+        "If the cover is sinking quickly, the advice changes. One longtime above ground pool service company recommends releasing the cover cable or untying the cover, so the weight of snow, ice and water isn't pulling on the frame. It also suggests keeping 1 to 2 feet of water in the pool, if possible, to help it stand up to wind. A loaded cover can let go suddenly, so if there's a lot of weight on it or the wall looks bent, stay back and call a pool professional. A loose cover also won't keep anyone out of the water, so keep gates locked and access to the pool blocked.",
+        "Don't drain the pool to hunt for the leak. Vinyl shrinks as the water leaves, and an older liner may not stretch back into place.",
+        "## Patch it or replace it?",
+        "That decision can usually wait for warm weather. A small puncture or a single tear can often be patched. Several holes, brittle or stretched vinyl, or leaks that keep coming back after patching all point to a new liner. Vinyl liners typically last about 7 to 10 years, and some last longer with good care, so your liner's age is a helpful clue.",
+        "If yours looks like it's near the end, winter is a good time to plan. Brightside Pools handles liner replacements as well as spring openings, and you can book at brightsidepools.netlify.app. Until then, keep those notes and keep an eye on the cover."
+      ],
+      "sources": [
+        {
+          "title": "Winter Pool Problems (Leslie's)",
+          "url": "https://lesliespool.com/blog/winter-pool-problems.html"
+        },
+        {
+          "title": "My Winterized Pool Is Leaking Water (In The Swim)",
+          "url": "https://intheswim.com/blog/my-winterized-pool-is-leaking-water.html"
+        },
+        {
+          "title": "Aboveground Pool Water Loss (Teddy Bear Pools & Spas)",
+          "url": "https://teddybearpools.com/?p=4126"
+        },
+        {
+          "title": "How to Identify and Fix Common Pool Liner Issues (The Pool Factory)",
+          "url": "https://www.thepoolfactory.com/blogs/pool-care/how-to-identify-and-fix-common-pool-liner-issues"
+        }
+      ]
+    },
+    {
       "slug": "winter-pump-filter-storage",
       "title": "Keeping your pool pump and filter safe through a Michigan winter",
       "date": "2026-11-30",
