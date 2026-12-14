@@ -526,6 +526,16 @@ footer a{color:var(--muted)}
 [data-page]{animation:fade .35s ease}
 @media (prefers-reduced-motion:reduce){[data-page]{animation:none}}
 @keyframes fade{from{opacity:.4}to{opacity:1}}
+
+/* TikTok videos on the home page */
+.ttgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:40px auto 0;max-width:900px;text-align:left}
+.ttcard{margin:0;min-width:0}
+.ttframe{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:18px;overflow:hidden;background:#0b0b0c;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.ttframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ttcard figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+.ttcard figcaption a{color:inherit}
+.ttactions{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:center;margin-top:28px}
+@media (max-width:760px){.ttgrid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;gap:14px}.ttcard{scroll-snap-align:center}}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -632,6 +642,19 @@ footer a{color:var(--muted)}
         <div class="stat"><b>9</b><span>years in the pool industry</span></div>
         <div class="stat"><b>3</b><span>years as Brightside Pools</span></div>
         <div class="stat"><b>1</b><span>owner on every job</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="band" id="tiktokWork">
+    <div class="wrap center">
+      <h2 class="h2">Watch us work.</h2>
+      <p class="lede narrow">A few installs and liner jobs straight from our TikTok. Every visit shows a different mix.</p>
+      <div class="ttgrid" id="ttGrid" aria-live="polite"></div>
+      <div class="ttactions">
+        <button class="btn" type="button" id="ttShuffle">Show me different videos</button>
+        <a class="more" href="https://www.tiktok.com/@brightside.pools" target="_blank" rel="noopener">See all our videos on TikTok</a>
       </div>
     </div>
   </section>
@@ -2783,6 +2806,38 @@ loadStories();
     });
   }
   render();
+})();
+
+// ---- TikTok videos on the home page: 3 random ones from our account, different on every visit ----
+(function(){
+  var TT = [{"id": "7384951278566362414", "t": "12′×24′ oval install"}, {"id": "7377188306821418282", "t": "POV: 24′ round pool install"}, {"id": "7377563390710943019", "t": "27′ round install"}, {"id": "7493561055352769838", "t": "15′×24′ oval install"}, {"id": "7492768549048438059", "t": "24′ round pool"}, {"id": "7492238429040774446", "t": "21′ round install, part 2"}, {"id": "7492219547693550894", "t": "21′ round install, part 1"}, {"id": "7395382276571385131", "t": "18′ round with a 6′×9′ deck"}, {"id": "7394622330401574190", "t": "21′ round install with main drains"}, {"id": "7394103456543427882", "t": "18′×40′ install, day 2"}, {"id": "7393875850611019051", "t": "18′×40′ pool with a deep end, day 1"}, {"id": "7393512202235301162", "t": "3-piece fan deck install"}, {"id": "7385516572401470763", "t": "12′×24′ installation"}, {"id": "7383426939450821934", "t": "27′ round install"}, {"id": "7382677956369386795", "t": "21′ round with center drains and a heater"}, {"id": "7382536224386420010", "t": "24′ round tear down and re-install, part 2"}, {"id": "7382373745773514027", "t": "24′ round tear down and re-install, part 1"}, {"id": "7381422836654689578", "t": "27′ round install, part 2"}, {"id": "7381244847501577518", "t": "27′ round install, part 1"}, {"id": "7379570411043884330", "t": "27′ tear down and re-install"}, {"id": "7378617911469968683", "t": "New liner installation"}, {"id": "7375351212750802218", "t": "24′ round install with center drains"}, {"id": "7374604203106307370", "t": "24′ round with center drains"}, {"id": "7374222265095015726", "t": "21′ liner install"}, {"id": "7373049322797108522", "t": "New liner on an 18′ round pool"}, {"id": "7372690509568986411", "t": "21′ round pool installation"}];
+  var grid = document.getElementById("ttGrid"), btn = document.getElementById("ttShuffle"), shown = [];
+  if (!grid) return;
+  function pick(n){
+    var pool = TT.filter(function(v){ return shown.indexOf(v.id) < 0; });
+    if (pool.length < n) pool = TT.slice();
+    for (var i = pool.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = pool[i]; pool[i] = pool[j]; pool[j] = x; }
+    return pool.slice(0, n);
+  }
+  function show(){
+    var list = pick(3); shown = list.map(function(v){ return v.id; });
+    grid.textContent = "";
+    list.forEach(function(v){
+      var fig = document.createElement("figure"); fig.className = "ttcard";
+      var box = document.createElement("div"); box.className = "ttframe";
+      var f = document.createElement("iframe");
+      f.src = "https://www.tiktok.com/player/v1/" + v.id + "?description=0&music_info=0&rel=0&native_context_menu=0&closed_caption=0";
+      f.title = v.t + " (Brightside Pools on TikTok)"; f.loading = "lazy";
+      f.allow = "fullscreen; encrypted-media; picture-in-picture"; f.referrerPolicy = "strict-origin-when-cross-origin";
+      box.appendChild(f);
+      var cap = document.createElement("figcaption"), a = document.createElement("a");
+      a.href = "https://www.tiktok.com/@brightside.pools/video/" + v.id; a.target = "_blank"; a.rel = "noopener"; a.textContent = v.t;
+      cap.appendChild(a); fig.appendChild(box); fig.appendChild(cap); grid.appendChild(fig);
+    });
+    grid.scrollLeft = 0;
+  }
+  show();
+  if (btn) btn.addEventListener("click", show);
 })();
 </script>
 
