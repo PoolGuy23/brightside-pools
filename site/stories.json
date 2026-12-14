@@ -1,6 +1,61 @@
 {
   "stories": [
     {
+      "slug": "winter-pool-safety-kids-pets",
+      "title": "Winter pool safety: keeping kids and pets away from a covered pool",
+      "date": "2026-12-14",
+      "category": "Safety",
+      "readMinutes": 4,
+      "summary": "A floating winter cover isn't a safety cover. Here's how to keep curious kids, holiday guests and pets safe around a closed above ground pool all winter.",
+      "body": [
+        "Once the pool is closed and the cover is on, it's easy to stop thinking about it until spring. But a covered pool in the snow can be one of the riskiest spots in the yard, especially with kids home for winter break and relatives visiting for the holidays. The good news is that a few simple habits go a long way.",
+        "## Why a closed pool still needs attention",
+        "Drowning is the leading cause of death for children ages 1 to 4, and most of those deaths happen in pools, often at the family's own home or at a relative's or neighbor's house. In a federal study of young children who drowned, nearly 70 percent weren't expected to be at the pool at all. Most young victims had been missing for five minutes or less, and drowning is often silent, with no splashing or yelling to warn anyone nearby.",
+        "None of that changes just because it's December.",
+        "## A winter cover is not a safety cover",
+        "This is the big one. The standard winter cover on most above ground pools floats on the water. It keeps out leaves and debris, but it isn't built to hold a person or a pet. Pediatricians warn that floating winter and solar covers can actually raise the drowning risk: a child may reach or step out onto the cover to grab a ball or toy, slip, and end up trapped underneath, out of sight.",
+        "Water sitting on top of the cover is a danger too. Falls onto a pool cover with as little as an inch of standing water have been fatal. That's another good reason to keep rain and snowmelt pumped off the cover through the winter.",
+        "A frozen, snow-covered pool can look solid enough to walk on. Make it a firm family rule that the pool, cover and ice are off-limits all winter, no matter how they look.",
+        "## Take away the easy ways up",
+        "The walls of an above ground pool are a helpful barrier, but only if a child can't climb over them. Walk the yard and look at it the way a curious 4-year-old would:",
+        "- Take down the pool ladder or steps, or lock them if they're attached to a deck. Follow the ladder manufacturer's instructions for removing and storing it.",
+        "- Move patio chairs, picnic tables, coolers, play equipment and anything else that could work as a step up to the pool wall or over a fence.",
+        "- If you have a deck that connects to the house, consider a secondary fence or gate between the house and the pool.",
+        "- Bring in pool toys so nothing on or near the cover tempts a child to reach for it.",
+        "## Check your fence and gates",
+        "Fencing is the most proven way to keep young children away from a pool. Experts recommend a fence at least 4 feet high that fully separates the pool from the house and yard, with no footholds or handholds and gaps between vertical slats of no more than 4 inches. Gates should close and latch on their own, open outward away from the pool, and have the latch at least 54 inches off the ground.",
+        "Winter is hard on fences, so look for loose boards, leaning posts and gaps after storms. Keep gates you don't use locked.",
+        "## Add a few more layers",
+        "No single step prevents every drowning, so safety experts recommend stacking several:",
+        "- If the house forms one side of the barrier, put alarms on doors that lead out toward the pool, and keep fresh batteries in them.",
+        "- Keep doors to the yard locked when young children are in the house.",
+        "- If a child goes missing, check the pool first, even if you don't think they could get in.",
+        "- Learn CPR. Winter is a great time to take a class, and it's also a good season to sign kids up for swim lessons at an indoor pool.",
+        "## Holiday guests",
+        "Visiting families may not know your yard. Let other parents know there's a pool out back, and when kids are outside sledding or playing in the snow, have an adult keep an eye on them.",
+        "## Planning ahead",
+        "If your winter cover is worn out or no longer fits snugly, spring is a good time to sort it out. When Brightside Pools opens your pool, we're happy to talk through what you'll need for next season's closing. Until then, stay warm and keep everyone safely away from the pool."
+      ],
+      "sources": [
+        {
+          "title": "Pool Dangers: Drowning Prevention When It's Not Swimming Time (HealthyChildren.org, American Academy of Pediatrics)",
+          "url": "https://www.healthychildren.org/English/safety-prevention/at-play/pages/pool-dangers-drowning-prevention-when-not-swimming-time.aspx"
+        },
+        {
+          "title": "Drowning Prevention Toolkit (U.S. Consumer Product Safety Commission)",
+          "url": "https://www.cpsc.gov/safety-education/neighborhood-safety-network/toolkits/drowning-prevention"
+        },
+        {
+          "title": "Five Simple Ways to Pool Safely 365 (Pool Safely)",
+          "url": "https://www.poolsafely.gov/five-simple-ways-to-poolsafely365"
+        },
+        {
+          "title": "Winter Pool Safety Tips (In The Swim)",
+          "url": "https://intheswim.com/blog/winter-pool-safety-tips.html"
+        }
+      ]
+    },
+    {
       "slug": "pool-losing-water-under-winter-cover",
       "title": "Is your pool losing water under its winter cover?",
       "date": "2026-12-07",
